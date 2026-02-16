@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Node example (optional)
+node_modules/
+
+# Python example (optional)
+__pycache__/
+
+#Intelliji Idea
+.idea

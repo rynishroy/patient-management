@@ -1,0 +1,14 @@
+### Post request to create a patient
+POST http://lb-be868955.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+    "name": "John Doe kafka",
+    "email": "kafka_test1d2@example.com",
+    "address": "123 main street",
+    "dateOfBirth": "1995-09-09",
+   "registeredDate": "1995-09-09"
+}
+
+###
